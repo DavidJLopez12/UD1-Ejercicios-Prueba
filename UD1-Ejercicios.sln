@@ -1,13 +1,19 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36511.14 d17.14
+VisualStudioVersion = 17.14.36511.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UD1-Ej1-Array", "UD1-Ej1-Array\UD1-Ej1-Array.csproj", "{7BEE8FDB-CCA8-40DA-8300-B7EF84C9678A}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UD1-Ej2-Clases", "UD1-Ej2-Clases\UD1-Ej2-Clases.csproj", "{4B8EF0FD-DD1B-4D43-9819-5B822A73A837}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UD1-Ej3-Herencia", "UD1-Ej3-Herencia\UD1-Ej3-Herencia.csproj", "{746151D4-BAA6-410B-BA85-FB26B374E22C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UD1-Ej4-Interfaz", "UD1-Ej4-Interfaz\UD1-Ej4-Interfaz.csproj", "{14120AD8-4128-4AF1-923A-E133447271FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UD1-Ej5-Excepciones", "UD1-Ej5-Excepciones\UD1-Ej5-Excepciones.csproj", "{5892D17E-E9D2-4AFE-BE26-61FF53966D7C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ud1-Ej6-AtracciónTerror", "Ud1-Ej6-AtracciónTerror\Ud1-Ej6-AtracciónTerror.csproj", "{6E89722B-8A93-44B5-A062-D8B7A6C9568F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -27,6 +33,18 @@ Global
 		{746151D4-BAA6-410B-BA85-FB26B374E22C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{746151D4-BAA6-410B-BA85-FB26B374E22C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{746151D4-BAA6-410B-BA85-FB26B374E22C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14120AD8-4128-4AF1-923A-E133447271FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14120AD8-4128-4AF1-923A-E133447271FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14120AD8-4128-4AF1-923A-E133447271FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14120AD8-4128-4AF1-923A-E133447271FC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5892D17E-E9D2-4AFE-BE26-61FF53966D7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5892D17E-E9D2-4AFE-BE26-61FF53966D7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5892D17E-E9D2-4AFE-BE26-61FF53966D7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5892D17E-E9D2-4AFE-BE26-61FF53966D7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E89722B-8A93-44B5-A062-D8B7A6C9568F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E89722B-8A93-44B5-A062-D8B7A6C9568F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E89722B-8A93-44B5-A062-D8B7A6C9568F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E89722B-8A93-44B5-A062-D8B7A6C9568F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
